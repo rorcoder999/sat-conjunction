@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/cache/*
+!data/cache/.gitkeep
+.pytest_tmp/
+data/socrates/
+results/
